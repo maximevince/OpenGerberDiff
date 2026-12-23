@@ -9,7 +9,8 @@ files never leave your machine.
 
 ## What it is
 
-- A **SvelteKit static SPA** — no backend, no accounts, no licensing, no telemetry.
+- A **SvelteKit static SPA** — no backend, no accounts, no licensing. The website
+  counts visits anonymously, without cookies; the desktop app counts nothing.
 - Runs in any modern browser; installable as a PWA that works fully offline and
   prompts to reload when a new version is deployed; optional thin Electron wrapper
   and optional CLI share the same core (later phases).
